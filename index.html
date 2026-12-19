@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Band!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>GUESS THE BAND!</h1>
+    <p id="round-number">Round 1 of 5</p>
+
+    <div class="tv-frame">
+        <img id="band-image" src="" alt="Guess the band">
+        <div class="tiles" id="tiles"></div>
+    </div>
+
+    <p id="boxes-left">Boxes left: 8</p>
+
+    <div class="guess-area">
+        <input type="text" id="guess-input" placeholder="Enter your band guess..." autocomplete="off">
+        <button id="guess-button">GUESS</button>
+    </div>
+
+    <p id="message">Who is the band?</p>
+    <button id="next-button" hidden>NEXT ROUND</button>
+
+    <audio id="band-song"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
