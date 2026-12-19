@@ -1,10 +1,10 @@
 // Replace these example names and filenames with your five bands.
 const bands = [
-    { name: "Band One", image: "assets/images/band1.jpg", song: "assets/songs/band1.mp3" },
-    { name: "Band Two", image: "assets/images/band2.jpg", song: "assets/songs/band2.mp3" },
-    { name: "Band Three", image: "assets/images/band3.jpg", song: "assets/songs/band3.mp3" },
-    { name: "Band Four", image: "assets/images/band4.jpg", song: "assets/songs/band4.mp3" },
-    { name: "Band Five", image: "assets/images/band5.jpg", song: "assets/songs/band5.mp3" }
+    { name: "Queen", image: "assets/images/band1.jpg", song: "assets/songs/band1.mp3" },
+    { name: "Status Quo", image: "assets/images/band2.jpg", song: "assets/songs/band2.mp3" },
+    { name: "The Beatles", image: "assets/images/band3.jpg", song: "assets/songs/band3.mp3" },
+    { name: "Dire Straits", image: "assets/images/band4.jpg", song: "assets/songs/band4.mp3" },
+    { name: "RIKKI", image: "assets/images/band5.jpg", song: "assets/songs/band5.mp3" }
 ];
 
 const totalSquares = 8;
